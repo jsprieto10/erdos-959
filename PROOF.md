@@ -39,13 +39,13 @@ Fix a set $P$ of $m$ distinct points, write $D$ for its positive distances, $F=\
 Suppose not. By finite minimax, there is a probability law $\mu$ on $R$ such that for every $d\in D$ and $S\subseteq P$,
 
 ```math
-f_S(d)\le \mathbb E_{r\sim\mu} f_S(dr)+\gamma F. \tag{1}
+f_S(d)\le \mathbb E_{r\sim\mu} f_S(dr)+\gamma F. \qquad\text{(1)}
 ```
 
 This extends to every $d>0$ since the left side vanishes outside $D$. It also holds for the lazy law $\nu=(\delta_1+\mu)/2$ and for weighted counts $f_w$ with pair weight $`w_xw_y`$, $0\le w_x\le1$, by independent selection. Start at $d_0$ with $`f_P(d_0)=F`$, and take independent multiplicative steps of law $\nu$ to obtain $d_j$. Iterating (1) yields
 
 ```math
-\mathbb E f_P(d_j)\ge(1-j\gamma)F,\qquad \Pr(d_j\notin D)\le j\gamma. \tag{2}
+\mathbb E f_P(d_j)\ge(1-j\gamma)F,\qquad \Pr(d_j\notin D)\le j\gamma. \qquad\text{(2)}
 ```
 
 ## 3. One endpoint must witness many scales
@@ -73,13 +73,13 @@ where $`p_s(h)=\sum_x p_s(x)h(x)`$. Iterate (1) conditionally from $j$ to $T$ wi
 Subtracting from the expected terminal mass $\ge1-T\gamma$ gives $`\mathbb E p_{d_T}(B_{d_j})\ge 7/16-5/L\ge1/3`$ for large $L$. Sample one terminal point conditionally on the entire path from $`p_{d_T}`$, putting missing mass at a cemetery point in no $B_d$. It witnesses an expected fraction at least $1/3$ of the first $T$ times. If $b_i$ is the fraction of those times in bin $i$, the witnessed fraction on each path is at most $`(4L\sum_i b_i^2)^{1/2}`$ by Cauchy–Schwarz. Taking expectations and applying Jensen gives
 
 ```math
-\mathbb E\sum_i b_i^2\ge 1/(36L). \tag{3}
+\mathbb E\sum_i b_i^2\ge 1/(36L). \qquad\text{(3)}
 ```
 
 Put $`\delta=\mu\{r\lt 1/8\}`$. For two times separated by $k\ge1$, a common bin implies that their log base two difference has magnitude less than one. Realize each step by drawing $r$ from $\mu$ and independently keeping it with probability $1/2$, otherwise using $1$. Condition on all proposals and the coins except those of the $J$ proposals below $1/8$ in the intervening steps. Admissible subsets of these $J$ proposals form an antichain: each extra proposal decreases the sum by more than three. By Sperner's theorem their probability is at most $2^{-J}\binom{J}{\lfloor J/2\rfloor}\ll(J+1)^{-1/2}$. Here $J$ is binomial with parameters $k,\delta$; by Cauchy–Schwarz and $\mathbb E(1+J)^{-1}=[1-(1-\delta)^{k+1}]/[(k+1)\delta]$, this gives $O((k\delta)^{-1/2})$ if $\delta>0$. Summing over ordered pairs of times,
 
 $$
-1/(36L)\le 1/T+O((T\delta)^{-1/2}),\qquad \delta=O(L^{-8}). \tag{4}
+1/(36L)\le 1/T+O((T\delta)^{-1/2}),\qquad \delta=O(L^{-8}). \qquad\text{(4)}
 $$
 
 ## 4. A common algebraic test
@@ -121,7 +121,7 @@ For complex differences project onto the real line by $u\mapsto\Re(e^{-\mathrm i
 Normalize by the original $d_0$ and write $`r_{ij}=|z_i-z_j|/d_0`$. The test of §4 gives a real matrix $`H_{ij}=H(r_{ij})`$ off the diagonal, with real factors of cost $C\ll L^4$, such that
 
 $$
-H(1)=1,\quad -1\le H(r)\le1,\quad H(r)\le1-c_0 L^{-2}\quad\text{if detected}, \tag{5}
+H(1)=1,\quad -1\le H(r)\le1,\quad H(r)\le1-c_0 L^{-2}\quad\text{if detected}, \qquad\text{(5)}
 $$
 
 for an absolute $c_0>0$. We may enlarge $C$ to a fixed constant times $L^4$.
