@@ -6,9 +6,9 @@ A partial result for [Erdős problem 959](https://www.erdosproblems.com/959). Pr
 
 Let U(n) be the largest possible number of unordered unit-distance pairs on n points in the Euclidean plane. Let M(n) maximize the gap between the two highest distance multiplicities (a tie gives zero). The note proposes that, for large n,
 
-$$
+```math
 c\,U(n)/(\log n)^{34} \le M(n) \le U(n)
-$$
+```
 
 for an absolute positive c. This transfers power exponents, not constant factors. No assertion is made about a gap in every unit-distance extremizer. Previous polynomial lower bounds for M are not claimed as new.
 
